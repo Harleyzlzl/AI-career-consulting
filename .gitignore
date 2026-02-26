@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 环境变量与密钥
+.env
+.env.local
+
+# 数据与模型（体积大，建议单独管理或云端存储）
+vector_db/
+career_vector_db_zh/
+bge_m3_local/
+data/
+
+# 历史记录（本地用户数据）
+history/
+
+# IDE
+.vscode/
+.idea/
+*.swp
